@@ -57,7 +57,7 @@ make -j$(nproc)
 sudo make install
 sudo ldconfig
 ```
-### 核心代码实现
+### 二、核心代码实现
 #### 2.1 定义 H.265 编解码器常量
 文件: modules/video_coding/codecs/h265/include/h265_globals.h
 ```
